@@ -1,0 +1,9 @@
+.vs/
+/HIMS.Server/bin/Debug/net8.0/cs
+/HIMS.Server/bin/Debug/net8.0/de
+/HIMS.Server/bin/Debug/net8.0/es
+hims.client/build/
+hims.client/obj/
+HIMS.Server/bin/
+HIMS.Server/obj/
+/hims.client/.npm-cache

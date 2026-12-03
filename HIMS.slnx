@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="hims.client/hims.client.esproj">
+    <Build />
+    <Deploy Solution="Release|*" />
+  </Project>
+  <Project Path="HIMS.Server/HIMS.Server.csproj" />
+</Solution>

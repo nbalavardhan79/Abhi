@@ -1,0 +1,1500 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+
+.rownomargin {
+  margin-left: 0px !important;
+  margin-right: 0px !important;
+  margin-bottom: 0px !important;
+}
+
+.Login-image {
+  width: 100%;
+  height: 100vh;
+}
+
+.Login-image img {
+  width: 100%;
+  height: 100vh;
+}
+
+.Login-logo {
+  width: 200px;
+  height: 200px;
+}
+
+.Login-logo img {
+  width: 100%;
+  height: 100%;
+}
+
+.W-100 {
+  width: 100% !important;
+}
+
+.h-100 {
+  width: 100vh !important;
+}
+
+.nopadding {
+  padding-left: 0px !important;
+  padding-right: 0px !important;
+}
+
+.css-si86to-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input.css-si86to-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input.css-si86to-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input {
+  padding-right: 32px;
+  font-size: 14px;
+}
+
+.css-1kfabtt-MuiFormLabel-root-MuiInputLabel-root {
+  font-size: 13px !important;
+}
+
+.css-1rju2q6-MuiButtonBase-root-MuiMenuItem-root {
+  font-size: 13px !important;
+}
+
+table thead tr th {
+  font-size : 11px;
+  background-color: #eee !important;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+table tbody tr td {
+  font-size : 13px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+
+body {
+  font-family: "Open Sans", serif;
+  background: #ebe9e9;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 3px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #fff; 
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: darkgray; 
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #3e424d; 
+}
+
+header {
+  width : 100%;
+  height: 50px;
+  background: #fff;
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  z-index: 1000;
+}
+
+header .ShortLogo {
+  width: 40px;
+  height: 40px;
+  border-radius: 20%;
+}
+
+header .LogoText {
+  color: rgba(172, 146, 4, 0.89);
+  font-weight: 700;
+  font-family : Arial, Helvetica, sans-serif !important;
+  margin-left: 8px !important;
+  line-height: 1.2;
+  text-decoration: none !important;
+}
+
+header .LogoBrand {
+  text-decoration: none;
+}
+
+header .row {
+  margin: 0px !important;
+}
+
+header button.rounded-circle {
+  min-width: 40px !important;
+  width: 40px !important;
+  height: 40px !important;
+  background: #f0f5ff !important;
+  color : #292929;
+}
+
+header button.rounded-circle svg {
+  color : #292929;
+  font-size: 18px !important;
+  transition: all 0.3s ease-in-out;
+}
+
+header button.rounded-circle:hover svg {
+  color: #0858f7 !important;
+}
+
+.myAcc .userImg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  width: 40px;
+  height: 40px;
+  border : 1px solid #142444;
+  padding : 2px;
+  border-radius: 100%;
+}
+
+.myAcc .userImg .rounded-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  position: relative;
+}
+
+.myAcc .userImg .rounded-circle img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.myAcc {
+  text-align: left !important;
+}
+
+.myAcc .userInfo {
+  padding-left: 10px;
+}
+
+.myAcc .userInfo h4 {
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 0px;
+  color: #142444 !important;
+}
+
+.myAcc .userInfo p {
+  font-size: 10px;
+  font-weight: 600;
+  color: #000;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  opacity: 0.7;
+}
+
+#account-menu li {
+  font-size: 14px !important;
+  padding: 12px 15px !important;
+}
+
+#account-menu li svg {
+  font-size: 20px !important;
+}
+
+#Notification_Icon .MuiPaper-elevation {
+  top : 8.5% !important;
+  right : 18% !important;
+  width : 250px !important;
+  left : auto !important;
+}
+
+.Main .SidebarWrapper {
+  width: 17%;
+  height: 100vh;
+  flex: 0 0 17%;
+  transition: all 0.3s ease-in-out;
+}
+
+.Main .SidebarWrapper .Sidebar {
+  width: 17%;
+  height: 100vh;
+  max-height: calc(100% - 50px);
+  position : fixed;
+  top : 50px;
+  left : 0px;
+  background: #fff;
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+
+/* .Main .SidebarWrapper .Sidebar::-webkit-scrollbar{display: none;}
+.Main .SidebarWrapper:hover .Sidebar::-webkit-scrollbar{display: block;} */
+
+.Main .SidebarWrapper .Sidebar ul {
+  margin-left: 0px;
+  margin-bottom: 0px;
+  padding-left: 0px;;
+}
+
+.Main .SidebarWrapper .Sidebar ul li {
+  list-style: none;
+}
+
+.Main .SidebarWrapper .Sidebar ul li button {
+  width : 100% !important;
+  color: dimgray;
+  text-align: left;
+  justify-content: left;
+  text-transform: capitalize;
+  border-radius: 0px !important;
+  padding: 7px 15px !important;
+  align-items: center;
+  font-weight: 500 !important;
+  font-size: 12px;
+  font-family : Arial, Helvetica, sans-serif !important;
+}
+
+.Main .SidebarWrapper .Sidebar ul li button:hover {
+  color: #fff !important;
+  background-color: #3b5998 !important;
+  font-size: 13px;
+  font-weight: 500 !important;
+  transition: all 0.3s ease-in-out;
+}
+
+.Main .SidebarWrapper .Sidebar ul li button.active {
+  color: #fff !important;
+  background-color: #3b5998 !important;
+  font-size: 13px;
+  font-weight: 500 !important;
+  transition: all 0.3s ease-in-out;
+}
+
+.Main .SidebarWrapper .Sidebar ul li button.active .arrow {
+  transform: rotate(90deg);
+}
+
+.Main .SidebarWrapper .Sidebar ul li button:hover .icon svg{
+  color: #fff !important;
+  font-size: 15px;
+  transition: all 0.3s ease-in-out;
+}
+
+.Main .SidebarWrapper .Sidebar ul li button.active .icon svg{
+  color: #fff !important;
+  font-size: 15px;
+  transition: all 0.3s ease-in-out;
+}
+
+.Main .SidebarWrapper .Sidebar ul li button .icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  margin-right: 10px;
+}
+
+.Main .SidebarWrapper .Sidebar ul li button .icon svg {
+  color: #000;
+  opacity: 0.8;
+  font-size: 15px;
+}
+
+.Main .SidebarWrapper .Sidebar ul li button .arrow {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 12px;
+  height: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.part1 {
+  flex: 0 0 auto;
+  width: 16.5%;
+  background: #f6f7fa;
+  padding-left: 0px;
+  padding-right: 0px;
+}
+
+.Main .SidebarWrapper .Sidebar ul .submenu {
+  padding-left: 23px;
+  height : 0px;
+}
+
+.Main .SidebarWrapper .Sidebar ul .submenu li {
+  width: 100%;
+  list-style: none;
+  border-left: 1px solid darkgray;
+  padding-left: 17px;
+}
+
+.Main .SidebarWrapper .Sidebar ul .submenu li:hover {
+  border-left: 3px solid #3b5998;
+  background-color: #fff !important;
+}
+
+.Main .SidebarWrapper .Sidebar ul .submenu li a {
+  color : #5e5d72 !important;
+  text-decoration: none;
+  display : block;
+  padding : 5px 0px;
+  font-size: 12px;
+  font-weight : 500;
+  transition: all 0.3s ease-in-out;
+}
+
+.Main .SidebarWrapper .Sidebar ul .submenu li a:hover {
+  color: #3b5998 !important;
+  font-size: 13px;
+  font-weight: 500 !important;
+  transition: all 0.3s ease-in-out;
+}
+
+.Main .SidebarWrapper .Sidebar ul .submenuWrapper{transition: all 0.3s ease-in-out;height: 0px;overflow: hidden;}
+.Main .SidebarWrapper .Sidebar ul .submenuWrapper.colapsed .submenu {opacity: 0;}
+
+.Main .SidebarWrapper .Sidebar ul .submenuWrapper.colapse {height: auto;overflow: inherit;}
+.Main .SidebarWrapper .Sidebar ul .submenuWrapper.colapse .submenu {opacity: 1; height: auto;}
+
+.right-content {
+  padding: 50px 15px;
+}
+
+.breadcrumb {
+	display: inline-block;
+	box-shadow: 0 0 15px 1px rgba(0, 0, 0, 0.35);
+	overflow: hidden;
+	border-radius: 5px;
+	counter-reset: flag; 
+}
+
+.breadcrumb a {
+	text-decoration: none;
+	outline: none;
+	display: block;
+	float: left;
+	font-size: 14px;
+	line-height: 36px;
+	color: white;
+	padding: 0 30px 0 60px;
+	background: #333;
+	background: linear-gradient(#333, #111);
+	position: relative;
+}
+
+.breadcrumb a:first-child {
+	padding-left: 46px;
+	border-radius: 5px 0 0 5px;
+}
+.breadcrumb a:first-child:before {
+	left: 14px;
+}
+.breadcrumb a:last-child {
+	border-radius: 0 5px 5px 0;
+	padding: 0 30px 0 60px;
+}
+
+.breadcrumb a.active, .breadcrumb a:hover{
+	background: #111;
+	background: linear-gradient(#333, #111);
+}
+.breadcrumb a.active:after, .breadcrumb a:hover:after {
+	background: #222;
+	background: linear-gradient(145deg, #333, #222);
+}
+
+.breadcrumb a:after {
+	content: '';
+	position: absolute;
+	top: 0; 
+	right: -18px;
+	width: 36px; 
+	height: 36px;
+	transform: scale(0.707) rotate(45deg);
+	z-index: 1;
+	background: #555;
+	background: linear-gradient(135deg, #777, #333);
+	box-shadow: 
+		2px -2px 0 2px rgba(0, 0, 0, 0.4), 
+		3px -3px 0 2px rgba(255, 255, 255, 0.1);
+	border-radius: 0 5px 0 50px;
+}
+
+.breadcrumb a:last-child:after {
+	content: none;
+}
+
+.breadcrumb a:before {
+	content: counter(flag);
+	counter-increment: flag;
+	border-radius: 100%;
+	width: 20px;
+	height: 20px;
+	line-height: 20px;
+	margin: 8px 0;
+	position: absolute;
+	top: 0;
+	left: 30px;
+	background: #333;
+	background: linear-gradient(#333, #300);
+	font-weight: bold;
+  text-align: center;
+  color : #fff;
+}
+
+
+.flat a, .flat a:after {
+	background: #fff;
+	color:dimgray;
+	transition: all 0.7s;
+}
+.flat a:before {
+	background: #111;
+	box-shadow: 0 0 0 1px #00c;
+}
+.flat a:hover, .flat a.active, 
+.flat a:hover:after, .flat a.active:after {
+  color : #fff;
+	background: #3b5998;
+}
+
+.Main .Content {
+  width: 83%; 
+  flex: 0 0 83%;
+}
+
+.dashboardBoxWrapper {
+  gap:15px; 
+  width: 100%; 
+  flex-wrap: wrap;
+}
+
+.dashboardBoxWrapper .dasboardBox {
+  width: 48%; 
+  height: 120px; 
+  background: #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 10px;
+}
+
+.dashboardBoxWrapperRow .box {
+  width:100%; 
+  height: 100%; 
+  background: #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.dasboardBox .dasboardIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  margin-right: 10px;
+  margin-top: 10px;
+}
+
+.dasboardBox .dasboardIcon svg {
+  color: #eee;
+  opacity: 0.8;
+  font-size: 80px;
+}
+
+.dasboardBox .coll {
+  margin: 23px 20px;
+}
+
+.dasboardBox .coll h6 {
+  font-size : 19px;
+  font-weight: 700;
+}
+
+.dasboardBox .coll span {
+  font-size : 20px;
+  font-weight: 800;
+}
+
+.box .dashboardChart {
+  width : 100% !important;
+  height : 210px !important;
+}
+
+.box .coll {
+  padding: 9px 20px;
+  background: #c788db;
+}
+
+.box .coll h6 {
+  font-size : 15px;
+  font-weight: 700;
+  color : #fff;
+}
+
+.card {
+  margin : 10px 0px;
+  border-radius: 10px;
+  padding : 10px;
+}
+
+.card .hd {
+  font-size: 13px;
+  font-weight: 700;
+  color : #403e57;
+  text-transform: uppercase;
+}
+
+.hd {
+  font-size: 13px;
+  font-weight: 700;
+  color : #403e57;
+  text-transform: uppercase;
+}
+
+.card .TableFilterHD {
+  font-size: 10px;
+  font-weight: 700;
+  color : #403e57;
+  text-transform: uppercase;
+}
+
+table tbody .actions {
+  margin: 0 auto !important;
+}
+
+table tbody .actions button {
+  min-width: 30px !important;
+  width: 30px !important;
+  height: 30px !important;
+}
+
+table tbody .TableImage {
+  width : 120px;
+  height: 120px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+table tbody .TableImage img {
+  width : 100%;
+  height: 100%;
+}
+
+table tbody .TableUserImage {
+  width : 60px;
+  height: 60px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+table tbody .TableUserImage img {
+  width : 100%;
+  height: 100%;
+}
+
+table tbody .TableOrgImage {
+  width : 180px;
+  height: 60px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+table tbody .TableOrgImage img {
+  width : 100%;
+  height: 100%;
+}
+
+.ProjectImage {
+  width : 420px;
+  height : 420px;
+  border-radius: 10px !important;
+  margin: 0 auto !important;
+  overflow: hidden;
+}
+
+.ProjectImage img {
+  width : 100%;
+  height: 100%;
+}
+
+.tableFooter {
+  padding-bottom: 10px;
+}
+
+.tableFooter .pagination {
+  margin-left : auto;
+}
+
+table tbody .ProjectTeam span {
+  background: #ddd !important;
+  padding: 2px 8px;
+  border-radius: 10px;
+  margin-right: 5px;
+}
+
+.ModelBoxx {
+  height: 600px !important;
+  overflow: scroll;
+}
+
+
+/* comment box css start */
+
+.detailBox {
+  width: 100%;
+  height:400px;
+  border:1px solid #bbb;
+}
+.titleBox {
+  background-color:#fdfdfd;
+  padding:10px;
+}
+.titleBox label{
+color:#444;
+margin:0;
+display:inline-block;
+font-size: 14px;
+}
+
+.commentBox {
+  padding:10px;
+  border-top:1px dotted #bbb;
+}
+.commentBox .form-group:first-child, .actionBox .form-group:first-child {
+  width:80%;
+}
+.commentBox .form-group:nth-child(2), .actionBox .form-group:nth-child(2) {
+  width:18%;
+}
+.actionBox .form-group * {
+  width:100%;
+}
+
+.commentList {
+  padding:0;
+  list-style:none;
+  height:280px;
+  border-bottom: 1px solid #bbb;
+  overflow:auto;
+}
+.commentList li {
+  margin:0;
+  margin-bottom:20px;
+}
+.commentList li > div {
+  display:table-cell;
+  line-height: 1;
+}
+.commenterImage {
+  width:30px;
+  margin-top: 3px;
+  margin-right:5px;
+  height:100%;
+  float:left;
+}
+.commenterImage img {
+  width:100%;
+  border-radius:50%;
+  border: 1px solid dimgray;
+}
+
+.CurrentUser .commenterImage {
+  width:30px;
+  margin-right:5px;
+  height:100%;
+  float:right;
+}
+.CurrentUser .commenterImage img {
+  width:100%;
+  border-radius:50%;
+  border: 1px solid dimgray;
+}
+
+.commentText {
+  padding-top: 2px;
+}
+
+.commentText h6 {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: capitalize;
+    margin: 0px 1px 4px 0px;
+}
+
+.commentText p {
+  margin:0;
+  font-size: 12px;
+}
+.sub-text {
+  color: dimgray;
+    font-family: verdana;
+    font-size: 10px;
+    font-weight: normal;
+}
+
+.commentText b {
+  font-weight: 500;
+}
+
+.CurrentUser {
+  overflow: hidden;
+}
+
+.CurrentUser .commentText {
+  padding-top: 2px;
+    padding-right: 5px;
+    float: right;
+    text-align: right;
+}
+
+.CurrentUser .commentText p {
+  margin:0;
+  font-size: 12px;
+}
+.CurrentUser .sub-text {
+  color: dimgray;
+    font-family: verdana;
+    font-size: 11px;
+    font-weight: normal;
+}
+
+
+.actionBox {
+  border-top:1px dotted #bbb;
+  padding:10px;
+}
+
+/* comment box css End */
+
+.CadFile {
+  text-decoration: None;
+  font-size:12px;
+  font-weight: bold;
+  color : #5861e4;
+  text-transform: uppercase;
+}
+
+.CadFile svg {
+  font-size: 30px;
+  padding-right: 5px;
+}
+
+.WorkOrderFile {
+  text-decoration: None;
+  font-size:12px;
+  font-weight: bold;
+  color : #e73a57;
+  text-transform: uppercase;
+}
+
+.WorkOrderFile svg {
+  font-size: 18px;
+  padding-right: 5px;
+}
+
+.product-item-cluster{
+  width:100%;
+  height: 500px;
+  border: 1px solid #bbb;
+  overflow: scroll;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.product-item-cluster ul {
+  margin: 0px;
+  padding: 0px;
+  width:100%;
+}
+
+.product-item-cluster ul li {
+  list-style: none !important;
+  display: inline-block;
+}
+
+.product-item-cont {
+  max-width: 265px;
+}
+
+.product-card {
+  background-color: var(--card-background);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #bbb;
+  margin:7px;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.product-card__image {
+  height: 180px;
+  padding: 20px;
+  overflow: hidden;
+  border-bottom: 1px solid #bbb;
+}
+
+.product-card__image img {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-card__image img {
+  transform: scale(1.05);
+}
+
+.product-card__info {
+  padding: 10px;
+}
+
+.product-card__title {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: var(--text-color);
+}
+
+.product-card__description {
+  font-size: 10px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.product-card__price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-card__price {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.product-card__btn {
+  color: white;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 12px !important;
+  font-weight: 600;
+  cursor: pointer;
+  text-transform: capitalize !important;
+  transition: background-color 0.3s ease;
+}
+
+.mini-cart-popup {
+  width: 100%;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-header h2 {
+  margin: 0;
+  font-size: 16px;
+  text-transform: capitalize;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.free-shipping {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.shipping-icon {
+  font-size: 20px;
+  margin-right: 8px;
+}
+
+.separator {
+  width: 100%;
+  height: 2px;
+  background-color: black;
+  margin: 10px 0;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.product-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+}
+
+.product-details {
+  flex-grow: 1;
+  margin-left: 10px;
+}
+
+.product-details p {
+  font-size: 10px;
+  margin: 0;
+}
+
+.price {
+  color: #FF0000;
+  font-weight: bold;
+}
+
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.quantity-input {
+  width: 30px;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin: 0 5px;
+}
+
+.minus-btn, .plus-btn {
+  background: none;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 30px;
+  height: 30px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.cart-footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.view-bag-btn, .checkout-btn {
+  width: 48%;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.view-bag-btn {
+  background-color: white;
+  border: 1px solid #000;
+}
+
+.checkout-btn {
+  background-color: black;
+  color: white;
+}
+
+.ProjectLogo {
+  width : 100%;
+  height: 420px;
+  background-color: #eee;
+}
+
+.ProjectLogo img {
+  width : 100%;
+  height: 100%;
+}
+
+.UserLogo {
+  width : 90%;
+  height: 185px;
+  background-color: #eee;
+  margin: 0 auto;
+}
+
+.UserLogo img {
+  width : 100%;
+  height: 100%;
+}
+
+.OrgLogo {
+  width : 100%;
+  height: 65px;
+  background-color: #eee;
+  margin: 0 auto;
+}
+
+.OrgLogo img {
+  width : 100%;
+  height: 100%;
+}
+
+input[type=file]::file-selector-button {
+  background-color: #fff;
+  color: #000;
+  border: 0px;
+  border-right: 1px solid darkgray;
+  padding: 10px 15px;
+  margin-right: 20px;
+  transition: .5s;
+}
+
+input[type=file]::file-selector-button:hover {
+  background-color: #eee;
+  border: 0px;
+  border-right: 1px solid darkgray;
+  cursor: pointer;
+}
+
+.columnspecial {
+
+  background-color : #dea47c !important;
+  text-align : left;
+  font-size : 12px;
+  font-weight : bold;
+  text-transform: uppercase;
+}
+
+
+.FactoryOptionList {
+  margin: 0;
+  padding: 0;
+}
+
+.FactoryOptionList li {
+  list-style: none;
+  display: inline-block;
+  margin-left: 40px;
+  cursor: pointer;
+}
+
+.ClientApproval {
+  background-color: #fff !important;
+  color: blue !important;
+  font-size: 15px;
+  margin-left: 5px;
+}
+
+.FactoryApproval {
+  background-color: #fff !important;
+  color: orange !important;
+  font-size: 15px;
+  margin-left: 5px;
+}
+
+.CompanyApproval {
+  background-color: #fff !important;
+  color: green !important;
+  font-size: 15px;
+  margin-left: 5px;
+}
+
+.OrderCancelled {
+  background-color: #fff !important;
+  color: red !important;
+  font-size: 15px;
+  margin-left: 5px;
+}
+
+.css-13xfq8m-MuiTabPanel-root {
+    padding: 6px !important;
+}
+
+.slick-slide::before {
+  outline: none !important;
+}
+
+.sliderSml .slick-slide {
+  padding-right: 5px;
+}
+
+.sliderSml .slick-slide .item {
+  border-radius : 7px !important;
+  overflow:hidden;
+  border : 1px dashed #ccc !important;
+  cursor: pointer;
+}
+
+.sliderSml *, .sliderBig * {
+  transition : all 0.2s !important;
+}
+
+.sliderBig .item {
+  overflow:hidden;
+  border-radius : 7px;
+  border : 2px dashed #ccc !important;
+}
+
+.sliderSml .slick-slide img {
+    display: block;
+    width: 100% !important;
+    height: 100px !important;
+}
+
+.sliderBig .slick-slide img {
+    display: block;
+    width: 100% !important;
+    height: 350px !important;
+}
+
+.ImagesDetails .sliderSml .slick-slide img {
+    display: block;
+    width: 100% !important;
+    height: 150px !important;
+}
+
+.ProductDescriptionInDetails {
+  width : 100%;
+  Height : auto;
+  padding : 5px 5px;
+  margin-top: 10px;
+}
+
+.ProductDescriptionInDetails span {
+  font-size : 12px;
+  text-transform: uppercase;
+  background-color: #ddd;
+  color : #333;
+  padding: 5px;
+}
+
+.ProductDescriptionInDetails p {
+  font-size : 12px;
+  color : #333;
+  padding: 5px;
+  margin-top : 15px;
+  text-align: justify;
+}
+
+.ProductDescriptionInDetails p b {
+  color : #1976d2;
+}
+
+.ProductDescriptionInDetails ul {
+  margin-top:10px;
+  margin-bottom: 10px;
+  padding : 0px;
+}
+
+.ProductDescriptionInDetails ul li {
+  display: inline-block;
+  margin:2px;
+  width : 30px;
+  height : 30px;
+  overflow: hidden;
+  border: 1px solid #999;
+}
+
+.ProductDescriptionInDetails ul li img {
+  width:100%;
+  height: 100%;
+}
+
+.ProductDescriptionInDetails .ImagesDetails {
+  margin-top: 10px;
+}
+
+.ProjectLogo label {
+  margin : 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border:1px dotted #999;
+  border-radius: 5px;
+  width:100%;
+  height:135px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.ProjectLogo label input {
+  display: none;
+}
+
+.ProductColorImgs ul {
+  margin:0px;
+  padding: 0px;
+}
+
+.ProductColorImgs ul li {
+  display: inline-block;
+  margin-right: 10px;
+  margin-bottom: 20px;
+}
+
+.ProductColorImgs ul li .ColorImgs {
+  width : 150px;
+  height: 140px;
+  overflow: hidden;
+  position: relative;
+  border : 1px solid #999;
+}
+
+.ProductColorImgs ul li .ColorImgs button {
+  padding-left : 9px;
+  padding-right : 0px;
+  min-width : 14px;
+  width : 20px;
+  height : 18px;
+  position: absolute;
+  top:0%;
+  right: 0%;
+}
+
+.ProductColorImgs ul li .ColorImgs img {
+  width: 100%;
+  height: 100%;
+}
+
+.css-1mbxq6w-MuiTreeItem-label {
+    width: 100%;
+    box-sizing: border-box;
+    min-width: 0;
+    position: relative;
+    overflow: hidden;
+    font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+    font-weight: 400;
+    font-size: 0.8rem !important;
+    line-height: 1.5;
+    letter-spacing: 0.00938em;
+}
+
+.css-rizt0-MuiTypography-root {
+    margin: 0;
+    font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+    font-weight: 400;
+    font-size: 0.8rem !important;
+    line-height: 1.5;
+    letter-spacing: 0.00938em;
+}
+
+.css-7yn9vh-MuiAutocomplete-root .MuiOutlinedInput-root.MuiInputBase-sizeSmall {
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+    padding-left: 4px !important;
+}
+
+.css-7yn9vh-MuiAutocomplete-root .MuiOutlinedInput-root.MuiInputBase-sizeSmall .MuiAutocomplete-input {
+        padding: 4.5px 4px 4.5px 4px !important;
+        font-size: 12px !important;
+}
+
+.css-1pzfmz2-MuiInputBase-input-MuiOutlinedInput-input {
+    font: inherit !important;
+    letter-spacing: inherit !important;
+    color: currentColor !important;
+    padding: 4px 0 5px !important;
+    border: 0 !important;
+    box-sizing: content-box !important;
+    background: none !important;
+    height: 1em !important;
+    margin: 0 !important;
+    -webkit-tap-highlight-color: transparent !important;
+    display: block !important;
+    min-width: 0 !important;
+    width: 100% !important;
+    -webkit-animation-name: mui-auto-fill-cancel !important;
+    animation-name: mui-auto-fill-cancel !important;
+    -webkit-animation-duration: 10ms !important;
+    animation-duration: 10ms !important;
+    padding-top: 1px !important;
+    padding: 6px 6px !important;
+    font-size: 14px !important;
+}
+
+.css-trm6af-MuiNativeSelect-root-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input {
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+    user-select: none !important;
+    border-radius: 0 !important;
+    cursor: pointer !important;
+    border-radius: 4px !important;
+    font: inherit !important;
+    letter-spacing: inherit !important;
+    color: currentColor !important;
+    padding: 4px 0 5px !important;
+    border: 0 !important;
+    box-sizing: content-box !important;
+    background: none !important;
+    height: 1em !important;
+    margin: 0 !important;
+    -webkit-tap-highlight-color: transparent !important;
+    display: block !important;
+    min-width: 0 !important;
+    width: 100% !important;
+    -webkit-animation-name: mui-auto-fill-cancel !important;
+    animation-name: mui-auto-fill-cancel !important;
+    -webkit-animation-duration: 10ms !important;
+    animation-duration: 10ms !important;
+    padding: 7px 7px !important;
+    font-size: 12px !important;
+}
+
+.css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input {
+    font: inherit !important;
+    letter-spacing: inherit !important;
+    color: currentColor !important;
+    padding: 4px 0 5px !important;
+    border: 0 !important;
+    box-sizing: content-box !important;
+    background: none !important;
+    height: 1em !important;
+    margin: 0 !important;
+    -webkit-tap-highlight-color: transparent !important;
+    display: block !important;
+    min-width: 0 !important;
+    width: 100% !important;
+    -webkit-animation-name: mui-auto-fill-cancel !important;
+    animation-name: mui-auto-fill-cancel !important;
+    -webkit-animation-duration: 10ms !important;
+    animation-duration: 10ms !important;
+    padding-top: 1px !important;
+    padding: 7px 15px !important;
+    padding-right: 0 !important;
+    font-size: 14px !important;
+}
+
+.css-1umw9bq-MuiSvgIcon-root {
+    width: 0.8em !important;
+    height: 0.8em !important;
+}
+
+.css-1pzfmz2-MuiInputBase-input-MuiOutlinedInput-input.Mui-disabled {
+    opacity: 1 !important;
+    /* -webkit-text-fill-color: rgba(0, 0, 1, 1); */
+    color: #000 !important;
+}
+
+.css-1gqmilo-MuiDataGrid-columnHeaderTitle {
+    font-weight: 600 !important;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    font-weight: var(--unstable_DataGrid-headWeight);
+    line-height: normal;
+    text-align: center !important;
+    text-transform: uppercase;
+    color: rgb(85, 85, 85, 0.7);
+    font-size: 12px;
+}
+
+.css-1dune0f-MuiInputBase-input-MuiOutlinedInput-input {
+    height: 0.4375em !important;
+    padding: 9px 14px !important;
+    font-size: 12px !important;
+}
+
+.css-19qnlrw-MuiFormLabel-root-MuiInputLabel-root {
+    transform: translate(14px, 8px) scale(1) !important;
+    max-width: calc(100% - 24px) !important;
+    font-size: 12px !important;
+}
+
+.css-10o2lyd-MuiStack-root {
+    overflow: hidden !important;
+}
+
+.css-jupps9-MuiInputBase-root-MuiOutlinedInput-root {
+    width: 73% !important;
+}
+
+.css-10o2lyd-MuiStack-root {
+    overflow: visible !important;
+    padding-top: 0px !important;
+}
+
+.css-1tkmop-MuiFormLabel-root-MuiInputLabel-root {
+    font-size: 12px !important;
+    padding: 0px 0px 5px 0px !important;
+    font-weight: bold !important;
+}
+
+.Mandatory-text {
+    color: #e60000 !important;
+}
+
+.css-trm6af-MuiNativeSelect-root-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input.MuiSelect-select {
+    height: 1em !important;
+    min-height: 1em !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+}
+
+.css-1n04w30-MuiInputBase-root-MuiOutlinedInput-root {
+    height: 1.6em;
+}
+
+.css-1ysp02-MuiButtonBase-root-MuiIconButton-root {
+    padding: 4px !important;
+}
+
+.css-tw6tsg-MuiButtonBase-root-MuiButton-root {
+    padding: 3px 10px !important;
+    font-size: 12px !important;
+}
+
+.css-sc8y68-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root {
+    line-height: 0.75em !important;
+}
+
+.Bed_List ul {
+    margin:0px;
+    padding:0px;
+}
+
+.Bed_List ul li {
+    display:inline-block;
+    margin-right: 20px;
+    text-align:center;
+}
+
+.Bed_List ul li a {
+    font-size: 35px;
+}
+
+.Bed_List ul li p {
+    font-size: 13px;
+}

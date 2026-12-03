@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "HIMS.Server\\HIMS.Server.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

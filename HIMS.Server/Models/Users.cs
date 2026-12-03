@@ -1,0 +1,75 @@
+namespace HIMS.Server.Models
+{
+    public class Users
+    {
+        public string? USER_ID { get; set; }
+        public string? USER_PWD { get; set; }
+        public string? USER_NAME { get; set; }
+        public string? USER_GS { get; set; }
+        public string? USER_ED { get; set; }
+        public string? USER_DE { get; set; }
+        public string? USER_DC { get; set; }
+        public string? USER_RP { get; set; }
+        public string? USER_VW { get; set; }
+        public string? USER_CD { get; set; }
+        public string? USER_MO { get; set; }
+        public string? USER_BO { get; set; }
+        public string? USER_AO { get; set; }
+        public string? USER_RFND { get; set; }
+        public string? USER_CLAB { get; set; }
+        public string? USER_SR { get; set; }
+        public string? USER_RE { get; set; }
+        public decimal? DISC_LMT { get; set; }
+        public string? USER_STATUS { get; set; }
+        public string? USER_DESC { get; set; }
+        public string? T_TIME { get; set; }
+        public DateTime? T_DT { get; set; }
+        public string? USER_REOPS { get; set; }
+        public string? USER_BD { get; set; }
+        public string? USER_UT { get; set; }
+        public string? USER_APR { get; set; }
+        public string? USER_FEER { get; set; }
+        public string? USER_MAS { get; set; }
+        public string? USER_WD { get; set; }
+        public string? USER_PR { get; set; }
+        public string? USER_LR { get; set; }
+        public string? USER_OED { get; set; }
+        public string? USER_ORED { get; set; }
+        public string? USER_DED { get; set; }
+        public string? USER_PE { get; set; }
+        public string? USER_DBD { get; set; }
+        public string? USER_OD { get; set; }
+        public string? USER_PD { get; set; }
+        public string? USER_DIS { get; set; }
+        public string? USER_LRD { get; set; }
+        public string? USER_LRE { get; set; }
+        public string? user_sa { get; set; }
+        public string? user_ps { get; set; }
+        public string? USER_PNC { get; set; }
+        public string? USER_IPED { get; set; }
+        public string? USER_CALLOFF { get; set; }
+        public string? USER_DEPTSEC { get; set; }
+        public string? USER_DESG { get; set; }
+        public string? USER_EXP { get; set; }
+        public string? COMP_ID { get; set; }
+        public string? USER_MRED { get; set; }
+        public string? USER_LOGIN { get; set; }
+        public string? user_pmc { get; set; }
+        public string? user_bdc { get; set; }
+        public string? user_compchg { get; set; }
+        public string? USER_REP { get; set; }
+        public string? USER_UC { get; set; }
+        public string? user_RegFEd { get; set; }
+        public string? USER_CONCODE { get; set; }
+        public string? USER_FREEOP { get; set; }
+        public string? USER_REFMAS { get; set; }
+        public string? USER_DUE { get; set; }
+        public string? USER_CORP { get; set; }
+        public decimal? SR_LMT { get; set; }
+        public int? Id { get; set; }
+        public DateTime? createdon { get; set; }
+        public string? USER_REFPROC { get; set; }
+        public string? USER_REFPYMT { get; set; }
+        public string? USER_REFED { get; set; }
+    }
+}
